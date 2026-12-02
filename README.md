@@ -46,8 +46,10 @@ comment at the top of `app/android/app/build.gradle.kts`.
 
 ## Status
 
-Phases 1–5 of 9 are complete: architecture, setup, encrypted database, examination
+Phases 1–6 of 9 are built: architecture, setup, encrypted database, examination
 management, printable answer sheets, the OMR engine (0 misread answers in 4,050
 simulated questions; physical tests pending), the camera scanner and review screen,
-grading with key revisions, and class analytics.
-See the development log for what's next.
+grading with key revisions, class analytics, and licensing with Google sign-in and Play
+Billing. Version 0.7.3 (build 21) is on Google Play Internal testing with the Premium
+subscription and server purchase checks set up; the test purchase on a phone is next,
+then Phase 7 (reports). See the development log for details.

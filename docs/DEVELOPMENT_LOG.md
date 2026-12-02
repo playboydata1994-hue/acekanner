@@ -16,8 +16,16 @@ project "ACE apps") checks purchases for both ACEkanner and ACEkor; build the fi
   `acekanner_premium_yearly` / base plan `yearly` (PHP 399, Philippines only), service
   account + `GOOGLE_PLAY_SERVICE_ACCOUNT` secret, real-time notifications, phone test.
 - App bundle `ACEkanner-0.7.3.aab` (build 21), signed with the upload key.
-- Waiting for the owner: App signing SHA-1, service account email, notifications saved.
-  Then: record the SHA-1, set `RTDN_SERVICE_ACCOUNT_EMAIL` and `RTDN_AUDIENCE` on the server.
+- Done the same day (`PLAY_CONSOLE_SETUP.md` steps 1–8): payments profile; app created and
+  0.7.3 (21) live on Internal testing; Play signing SHA-1 recorded and Android client
+  `ACEkanner Play builds` created; Google sign-in checked in the Play-installed app; license
+  testers; subscription active (PHP 399/year, Philippines); `play-billing` service account
+  with both apps and its key in Supabase; RTDN topic, push subscription and server secrets
+  set, and Google's test notifications accepted (POST 200).
+- 2 Dec 2026 check: `play-rtdn`, `license` and `acekor-license` answer unsigned calls with
+  401 as designed.
+- Next: step 9, the test purchase on the owner's phone (buy, cancel, restore, delete
+  account). Then Phase 7 (PDF/Excel/CSV reports).
 
 ## 2026-11-18 · Revision: quick checks use scans (0.7.3)
 

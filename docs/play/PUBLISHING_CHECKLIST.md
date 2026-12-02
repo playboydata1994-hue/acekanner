@@ -40,8 +40,9 @@ answers. Steps marked **(you)** are done in your Google accounts; steps marked
 
 ## Step 3 — Google sign-in (you, with Claude)
 
-- [ ] Phase 6 setup **Part 2**: Google Cloud project, consent screen, Web and Android
-      clients, Google provider in Supabase. Send me the Web client ID.
+- [x] Phase 6 setup **Part 2**: Google Cloud project, consent screen, Web and Android
+      clients, Google provider in Supabase. Send me the Web client ID. (Done; sign-in
+      checked in the Play-installed app on 19 Nov 2026.)
 - [ ] Consent screen **Branding**: app name `ACEkanner`, support email, logo optional,
       **App home page**, **Privacy policy link** and **Terms of service link** = your pages,
       authorised domain `playboydata1994-hue.github.io`.
@@ -53,9 +54,10 @@ answers. Steps marked **(you)** are done in your Google accounts; steps marked
 ## Step 4 — Release build (Claude)
 
 - [x] The three page addresses are in `app/config/acekanner.json`.
-- [ ] Put the Web client ID in `app/config/acekanner.json` (`ACEK_GOOGLE_WEB_CLIENT_ID`).
-- [ ] Build the signed app bundle:
+- [x] Put the Web client ID in `app/config/acekanner.json` (`ACEK_GOOGLE_WEB_CLIENT_ID`).
+- [x] Build the signed app bundle:
       `flutter build appbundle --release --dart-define-from-file=config/acekanner.json`.
+      (`ACEkanner-0.7.3.aab`, build 21, 19 Nov 2026.)
 - [ ] Check: targets Android 16 (API 36) ✔ (required for new apps since 31 Aug 2026);
       permissions match the list in `APP_CONTENT.md` (camera, internet,
       network state, Play Billing); no advertising ID.
@@ -73,7 +75,8 @@ answers. Steps marked **(you)** are done in your Google accounts; steps marked
 
 ## Step 6 — Create the app and fill in App content (you)
 
-- [ ] **Create app** (Phase 6 setup, Part 3, step 1).
+- [x] **Create app** (Phase 6 setup, Part 3, step 1). Done 19 Nov 2026, package
+      `com.acekanner.app`.
 - [ ] App content: privacy policy, app access, ads, content rating, target audience, news,
       data safety, government apps, financial features, health, advertising ID
       (`APP_CONTENT.md`, `DATA_SAFETY.md`).
